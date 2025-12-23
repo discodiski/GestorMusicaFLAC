@@ -1,0 +1,19 @@
+# QobuzFlacToolkit - Dependencias de Python
+# Instalar con: pip install -r requirements.txt
+
+# Descargador (1_descargar.py)
+selenium>=4.0.0
+webdriver-manager>=4.0.0
+psutil>=5.9.0
+
+# Organizador (2_ordenar.py)
+mutagen>=1.47.0
+
+# Analizador espectral (3_analizar_flac.py)
+soundfile>=0.12.0
+numpy>=1.24.0
+scipy>=1.10.0
+matplotlib>=3.7.0
+
+# Descargador de Qobuz (instalar por separado)
+# pip install qobuz-dl

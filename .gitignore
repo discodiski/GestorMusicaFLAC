@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Archivos generados por los scripts
+cola_descargas.txt
+historial_descargas.txt
+historial_backups_nas.txt
+*_FORENSE.png
+_INFORME_PERICIAL.txt
+🔬_Auditoria_Forense/
+
+# Entornos virtuales
+.env
+.venv
+env/
+venv/
+ENV/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.log
+
+# Credenciales
+*.credentials
+.qobuz-dl/
