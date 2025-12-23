@@ -1,6 +1,6 @@
 #!/bin/bash
 # ==============================================================================
-# INSTALADOR QobuzFlacToolkit para Linux (Ubuntu/Zorin OS/Fedora)
+# INSTALADOR GestorMusicaFLAC para Linux (Ubuntu/Zorin OS/Fedora)
 # ==============================================================================
 
 set -e  # Salir si hay errores

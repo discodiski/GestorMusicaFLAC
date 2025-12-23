@@ -1,4 +1,4 @@
-# QobuzFlacToolkit - Dependencias de Python
+# GestorMusicaFLAC - Dependencias de Python
 # Instalar con: pip install -r requirements.txt
 
 # Descargador (1_descargar.py)
